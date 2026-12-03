@@ -11,7 +11,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 test('TC-007 각 상품의 이미지가 정상적으로 표시되는지 확인', async ({ page }) => {
-    const products = await page.locator('.inventory_item');
+    const products = page.locator('.inventory_item');
 
     // 상품이 6개 표시되는지 확인
     await expect(products).toHaveCount(6);
