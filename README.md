@@ -1,28 +1,56 @@
 # QA Study
 
-QA 관련 개념과 테스트 방법을 공부하며 정리한 문서입니다.
+QA 직무 역량을 쌓기 위해 소프트웨어 테스트의 기본 개념과 테스트 방법을 학습하고, 다양한 테스트 도구를 활용한 실습 및 QA 프로젝트를 진행한 기록입니다.
 
-## Contents
+---
 
-* QA 기본 개념
-* SDLC / STLC
-* 테스트 종류
-* Test Scenario
-* Test Case
-* Test Condition
-* Positive Case / Negative Case / Edge Case
-* Test Practice
-* Test Report
-* Bug Report
-* API Test
-* SQL
-* MySQL
-* JIRA
-* Postman
-* API Test Project
-* Playwright
+## QA Portfolio
 
-## Documents
+실제 웹 서비스를 대상으로 테스트를 수행하고, 테스트 케이스 작성부터 결함 분석 및 자동화 테스트까지 진행한 프로젝트입니다.
+
+### 01. NEXT_forum QA Project
+
+직접 개발한 Next.js 게시판 서비스를 대상으로 주요 기능과 사용자 권한을 테스트하고, 발견한 결함을 분석 및 기록한 프로젝트입니다.
+
+- 테스트 범위: 회원가입, 로그인, 로그아웃, 게시글, 댓글, 좋아요, 사용자 권한
+- 수행 내용: Test Case, Bug Report, Postman, Playwright, MongoDB Compass, JIRA
+
+[프로젝트 자세히 보기](projects/portfolio/01_Forum-Project/README.md)
+
+### 02. SauceDemo QA Project
+
+SauceDemo 쇼핑몰을 대상으로 로그인부터 상품, 장바구니, 주문까지 주요 기능을 테스트하고, 수동 테스트와 자동화 테스트를 수행한 프로젝트입니다.
+
+- 테스트 범위: Login, Products, Cart, Checkout
+- 수행 내용: Test Scenario, Test Case, Bug Report, JIRA, Postman, Playwright
+- 테스트 케이스: 총 40개
+- 자동화 테스트: 총 18개
+
+[프로젝트 자세히 보기](projects/portfolio/02_Final-QA-Project/README.md)
+
+---
+
+## 학습 내용
+
+QA 직무에 필요한 기본 개념과 테스트 방법, 테스트 도구 및 기술을 학습했습니다.
+
+| 분야 | 학습 주제 |
+|---|---|
+| QA 기본 개념 | QA, SDLC, STLC |
+| 테스트 설계 | Testing Type, Test Scenario, Test Case, Test Condition |
+| 테스트 기법 | Positive Case, Negative Case, Edge Case |
+| 테스트 실습 | Login, Logout, Password Reset, Search, Signup |
+| 테스트 결과 | Test Report, Bug Report |
+| API 테스트 | API, HTTP, REST API, Postman |
+| 데이터베이스 | SQL, MySQL |
+| 협업 도구 | JIRA |
+| 테스트 자동화 | Playwright |
+
+---
+
+## 학습 자료
+
+학습한 개념과 실습 내용을 주제별로 정리했습니다.
 
 ### 01. QA Basic
 
