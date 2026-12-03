@@ -125,15 +125,15 @@ QA 직무에 필요한 기본 개념과 테스트 방법, 테스트 도구 및 �
 ### 08. MySQL
 
 * [MySQL](docs/08_MySQL/MySQL.md)
+* [Install](docs/08_MySQL/Install.md)
 * [Database](docs/08_MySQL/Database.md)
-* [Create Database](docs/08_MySQL/Create-database.md)
+* [CREATE DATABASE](docs/08_MySQL/Create-database.md)
 * [Table](docs/08_MySQL/Table.md)
-* [Create Table](docs/08_MySQL/Create-table.md)
+* [CREATE TABLE](docs/08_MySQL/Create-table.md)
 * [SELECT](docs/08_MySQL/Select.md)
 * [INSERT](docs/08_MySQL/Insert.md)
 * [UPDATE](docs/08_MySQL/Update.md)
 * [DELETE](docs/08_MySQL/Delete.md)
-* [Install](docs/08_MySQL/Install.md)
 
 ### 09. JIRA
 
