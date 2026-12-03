@@ -184,12 +184,8 @@ QA 직무에 필요한 기본 개념과 테스트 방법, 테스트 도구 및 �
 #### Test Resources
 
 * [iframe-test.html](docs/12_Playwright/tests/iframe-test.html)
-
 * [test.html](docs/12_Playwright/tests/test.html)
-
 * [test.txt](docs/12_Playwright/tests/test.txt)
-
 * [test-locator-screenshot.png](docs/12_Playwright/test-locator-screenshot.png)
-
 * [test-screenshot.png](docs/12_Playwright/test-screenshot.png)
 
