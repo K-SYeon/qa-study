@@ -116,7 +116,7 @@ NEXT_forum/
 ├── Bug-Report/
 │   └── NEXT-forum_Bug-Report.xlsx
 ├── JIRA/
-│   ├── JIRA.md
+│   ├── README.md
 │   └── images/
 │       ├── JIRA-BUG-001.jpg
 │       ├── JIRA-BUG-002.jpg
