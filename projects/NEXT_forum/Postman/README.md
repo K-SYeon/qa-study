@@ -9,7 +9,7 @@ Postman을 활용하여 `NEXT_forum` 프로젝트의 주요 API를 테스트하�
 ## 테스트 환경
 
 * OS: Windows 10
-* Browser: Chrome
+* Browser: Google Chrome
 * API Test Tool: Postman
 * Server: Next.js
 * Database: MongoDB
