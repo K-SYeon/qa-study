@@ -21,7 +21,7 @@ NEXT_forum 웹 애플리케이션을 대상으로 주요 기능과 사용자 흐
 - OS : Windows 10
 - Browser : Google Chrome
 - Test Application : NEXT_forum
-- Test URL : http://localhost:3000
+- Test URL : `http://localhost:3000`
 - Database : MongoDB Atlas
 
 ## 테스트 범위
